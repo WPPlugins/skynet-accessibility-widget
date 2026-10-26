@@ -4,7 +4,7 @@ Contributors: skynettechnologiesnevada2026
 Tags: WCAG, ADA, EAA, Section 508
 Requires at least: 4.9
 Tested up to: 7.0
-Stable tag: 1.2
+Stable tag: 1.1
 License: GPLv2 or later
 Requires PHP: 7.0
 
