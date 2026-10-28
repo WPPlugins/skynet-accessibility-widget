@@ -4,16 +4,20 @@ Contributors: skynettechnologiesnevada2026
 Tags: WCAG, ADA, EAA, Section 508
 Requires at least: 4.9
 Tested up to: 7.0
-Stable tag: 1.1
+Stable tag: 1.2
 License: GPLv2 or later
 Requires PHP: 7.0
 
 AI based Website Accessibility Solution Supporting WCAG 2.0, 2.1 & 2.2, Section 508, California Unruh Act and Other accessibility standards.
 
 == Description ==
+**Skynet Accessibility widget is [All in One Accessibility](https://www.skynettechnologies.com/all-in-one-accessibility) solution** for WordPress websites - one plugin that brings AI-powered accessibility features, compliance support, and customization together.
+
 The [WordPress Accessibility Widget](https://www.skynettechnologies.com/wordpress-accessibility-plugin) - SkynetAccessibility Widget gives businesses, agencies, non-profits, and organizations a quicker way to enhance accessibility on their WordPress websites.Built for the WordPress environment, the plugin adds an accessibility widget that supports WCAG 2.1, 2.2 guidelines, ADA, EAA, and Section 508 compliance, California Unruh, France RGAA, European EAA EN 301 549, UK Equality Act (EA), Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA and other [web accessibility standards](https://www.skynettechnologies.com/accessibility-standards) requirements - helping improve usability for visitors with visual, motor, cognitive, and learning disabilities.
 
 This [AI accessibility widget](https://www.skynettechnologies.com/all-in-one-accessibility) is ideal for websites built with WordPress themes, page builders, custom layouts, and multisite environments, offering quick, flexible, and scalable accessibility support.
+
+**SkynetAccessibility widget is pro grade all in one solution** - from AI-based widget features to manual audits, remediation, VPAT/ACR reports, and white-label options, everything you need for accessibility is available from a single provider.
 
 **The features of WordPress WCAG ADA EAA accessibility module:**
 * AI assisted enhancements including alternative text remediation, screen reader (voice can be customized) are the key features.
@@ -61,6 +65,10 @@ For more details, visit [WordPress accessibility plugin](https://www.skynettechn
 
 **Submit a Support Request**
 Please visit our [support page](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
+
+**All in One Accessibility for website, PDF and other documents**
+
+Accessibility goes beyond web pages. Along with the website widget, the add-ons below cover PDFs and other documents, so your entire digital content can meet WCAG and other accessibility standards.
 
 **WP accessibility widget paid add-ons**
 

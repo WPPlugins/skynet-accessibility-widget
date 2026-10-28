@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Plugin Name:         SkynetAccessibility Widget
  * Description:         A plugin to create ADA Accessibility
- * Version:             1.1
+ * Version:             1.2
  * Requires at least:   4.9
  * Requires PHP:        7.0
  * Author:              Skynet Technologies India
