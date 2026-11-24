@@ -4,7 +4,7 @@ Contributors: skynettechnologiesnevada2026
 Tags: WCAG, ADA, EAA, Section 508
 Requires at least: 4.9
 Tested up to: 7.0
-Stable tag: 1.2
+Stable tag: 1.3
 License: GPLv2 or later
 Requires PHP: 7.0
 
@@ -179,11 +179,11 @@ English (USA), English (UK), English (Australian), English (Canadian), English (
 
 
 == Changelog ==
+= 1.3 =
+* New widget settings UI: Appearance Design, Paid Features and Accessibility Score
 
 = 1.2 =
 * Updated required code
-
-
 
 = 1.0 =
 * Initial Release
