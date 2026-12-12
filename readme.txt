@@ -1,184 +1,299 @@
 === SkynetAccessibility Widget ===
-Plugin name: SkynetAccessibility Widget
 Contributors: skynettechnologiesnevada2026
-Tags: WCAG, ADA, EAA, Section 508
+Tags: accessibility, WCAG, ADA, EAA, Section 508
 Requires at least: 4.9
 Tested up to: 7.0
-Stable tag: 1.3
-License: GPLv2 or later
 Requires PHP: 7.0
+Stable tag: 1.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-AI based Website Accessibility Solution Supporting WCAG 2.0, 2.1 & 2.2, Section 508, California Unruh Act and Other accessibility standards.
+Free WCAG & ADA accessibility widget for WordPress. 190+ languages, skip links, reading mask, color and content adjustments.
 
 == Description ==
-**Skynet Accessibility widget is [All in One Accessibility](https://www.skynettechnologies.com/all-in-one-accessibility) solution** for WordPress websites - one plugin that brings AI-powered accessibility features, compliance support, and customization together.
 
-The [WordPress Accessibility Widget](https://www.skynettechnologies.com/wordpress-accessibility-plugin) - SkynetAccessibility Widget gives businesses, agencies, non-profits, and organizations a quicker way to enhance accessibility on their WordPress websites.Built for the WordPress environment, the plugin adds an accessibility widget that supports WCAG 2.1, 2.2 guidelines, ADA, EAA, and Section 508 compliance, California Unruh, France RGAA, European EAA EN 301 549, UK Equality Act (EA), Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA and other [web accessibility standards](https://www.skynettechnologies.com/accessibility-standards) requirements - helping improve usability for visitors with visual, motor, cognitive, and learning disabilities.
+**Skynet Accessibility Widget – Free WCAG & ADA Accessibility Widget for WordPress**
 
-This [AI accessibility widget](https://www.skynettechnologies.com/all-in-one-accessibility) is ideal for websites built with WordPress themes, page builders, custom layouts, and multisite environments, offering quick, flexible, and scalable accessibility support.
+This [free WordPress accessibility plugin](https://www.skynettechnologies.com/wordpress-accessibility-plugin) makes your website more usable for people with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies and helps align with WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, UAE Disability Act (Federal Law No. 29 of 2006), Saudi Web Accessibility Standards, Qatar National e-Accessibility Policy, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA, and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
 
-**SkynetAccessibility widget is pro grade all in one solution** - from AI-based widget features to manual audits, remediation, VPAT/ACR reports, and white-label options, everything you need for accessibility is available from a single provider.
+This lightweight [free WCAG & ADA accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly adds essential accessibility features that support inclusive browsing and compliance efforts.
 
-**The features of WordPress WCAG ADA EAA accessibility module:**
-* AI assisted enhancements including alternative text remediation, screen reader (voice can be customized) are the key features.
-* Voice Navigation, Dictionary, Virtual Keyboard, Accessibility Profiles, Sign language Libras (Brazilian Portuguese) Custom Widget Color, Icon size, Position, Custom trigger setup, GA4 Tracking, Adobe Accessibility Analytics Tracking, custom accessibility statement link are the top features.
-* Accessibility dashboard includes managing setting for customization of widget including size, icon, colors, position, user access management, widget open / close sound preferences, and more.
-* Supports over 190 languages. Perfect for multilingual WordPress websites, global businesses, and sites serving diverse communities.
+= Highlights =
 
-Explore the comprehensive [features of WP WCAG accessibility widget](https://www.skynettechnologies.com/sites/default/files/accessibility-widget-features-list.pdf).
+* **Free forever:** Essential accessibility features at no cost.
+* **Quick setup:** Installs in minutes with a lightweight script.
+* **Multilingual:** 190+ languages with automatic language detection.
+* **Customizable:** Match the widget's colors, size, icon, and position to your site's mobile and desktop designs.
+* **Free support:** Our support team helps with installation and any queries.
+* **Easy upgrade:** Upgrade to advanced accessibility anytime and get 100+ features, including screen reader, talk & type, and voice navigation. Try them with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription).
 
-**Why is this WP accessibility widget the preferred choice for WordPress websites?**
+= What You Get with the Free Widget =
 
-* Works seamlessly with classic themes, block themes, and most page builders (Elementor, Divi, Beaver Builder, Gutenberg, WPBakery, Astra, Kadence, Oxygen, Bricks, etc.).
-* The WP accessibility module enhances accessibility across pages, posts, WooCommerce stores, landing pages, blogs, and custom templates.
-* Compatible with WordPress multisite - individual sites can configure their own settings.
-* It requires minimal setup and can be managed directly from the WordPress dashboard, requires no code changes, and adapts automatically to theme updates.
+* Auto-detect language
+* 190+ languages
+* Skip to Navigation / Content / Footer
+* Content adjustment options
+* Visual & color adjustments
+* Reading mask
+* Widget customization (colors, size, icon, and position)
+* Accessibility statement
 
+Explore the [**free accessibility widget features guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
 
-**Security and privacy aligned**
+= Who Is the Free Widget For? =
 
-* It follows data protection and security practices aligned with: ISO 9001: 2015, ISO 27001: 2022, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
-* Skynet Technologies USA LLC is an organizational member of IAAP and of W3C.
-* This helps to maintain accessibility features while respecting privacy, data protection, and security expectations required in many U.S. and international sectors such as healthcare, education, and public services.
-* No personal data is intentionally stored by the module itself.
+Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using WordPress who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
+
+= Why Choose This Free Widget? =
+
+* Aligns with global accessibility standards.
+* Improves usability for people with visual, cognitive, and motor impairments.
+* Integrates smoothly with most WordPress themes and templates.
+* Supports multisite setups for global reach.
+* Free support from our team for installation and queries.
+* Core features at no cost.
+
+= Free vs Paid =
+
+See the full [free widget vs paid app comparison](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video).
+
+= Security and Privacy =
+
+* This free accessibility plugin follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2022, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
+* Skynet Technologies USA LLC is an organizational member of IAAP and W3C.
+* No personal data is intentionally stored by the plugin itself.
 * Site owners are responsible for reviewing their own compliance requirements.
 
-This helps meet expectations for industries like healthcare, education, government, and enterprise operations.
+= Limitations =
 
-**Who does this WordPress accessibility plugin help?**
+* Some advanced features require a commercial subscription and Paid Add-ons.
+* The plugin improves accessibility and usability but is not a full replacement for manual WCAG remediation.
 
-* It is suitable for small and mid-size businesses, ecommerce/WooCommerce stores, nonprofits and community organizations, schools, universities, and educational institutions, healthcare providers, government and public sector websites, enterprises managing large scale WordPress environments, agencies delivering accessible WordPress builds for clients.
+For more details, visit [**WordPress accessibility plugin**](https://www.skynettechnologies.com/wordpress-accessibility-plugin).
 
-For more details, visit [WordPress accessibility plugin](https://www.skynettechnologies.com/wordpress-accessibility-plugin).
+= Demo =
 
-* <strong>WordPress Accessibility DEMO URL</strong>
-[https://wp.skynettechnologies.us](https://wp.skynettechnologies.us/)
+See how the widget performs with improved accessibility features:
 
-* <strong>[Upgrade Plan](https://www.skynettechnologies.com/add-ons/product/all-in-one-accessibility-pro/?attribute_package-name=Small+Site+%2850K+Page+Views%2Fmo%29&attribute_subscription=1+Year)</strong>
+[youtube https://www.youtube.com/watch?v=VMHx30aUnR4]
 
+= CORS Policy Configuration =
 
-**Documentation**
+To avoid CORS policy issues, ensure the following URLs are allowed on your website. Add them to your CORS configuration or trusted domains list.
 
-* [WordPress Accessibility Plugin](https://www.skynettechnologies.com/wordpress-accessibility-plugin)
-* [How to install WP accessibility Plugin](https://www.skynettechnologies.com/blog/wp-accessibility-widget-installation-guide)
-* [Top WordPress Accessibility Plugin - Features Guide](https://www.skynettechnologies.com/sites/default/files/accessibility-widget-features-list.pdf)
+* **https://\*.skynettechnologies.com** – Skynet Technologies (Global Domain) – API access and resources
+* **https://\*.skynettechnologies.us** – Skynet Technologies (US Domain) – API access and resources
+* **https://skynetaccessibilityscan.com** – SkynetAccessibility Scanner – Accessibility scan results and score
+* **https://\*.googleapis.com** – Google APIs – Services like Fonts, Translation
+* **https://\*.gstatic.com** – Fonts APIs – Custom Fonts
+* **https://vlibras.gov.br** – VLibras, Brazilian Sign Language Service – Sign Language
+* **https://ipapi.co** – ipapi, IP Geolocation API – Called once during installation to detect an EU location and add the EU-based widget script (endpoint: `/json/`)
+
+**Instructions**
+
+1. Update your server's CORS configuration to include these URLs.
+2. Ensure wildcard subdomains (*) are supported where necessary.
+3. Verify functionality by testing requests to these domains.
+4. If issues persist, consult the documentation for CORS configuration guidance.
+
+= Documentation =
+
+* [**WordPress Accessibility Plugin**](https://www.skynettechnologies.com/wordpress-accessibility-plugin)
+* [**How to install the accessibility plugin on WordPress?**](https://www.skynettechnologies.com/wordpress-accessibility-plugin/installation-video)
+* [**WordPress accessibility plugin installation steps**](https://www.skynettechnologies.com/blog/wp-accessibility-widget-installation-guide)
+* [**How does accessibility widget work?**](https://www.skynettechnologies.com/all-in-one-accessibility/demo-video)
+* [**Free Accessibility Widget Features Guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf)
+* [**Free Widget vs Paid App Comparison**](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video)
+
+= Support =
 
 **Submit a Support Request**
-Please visit our [support page](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
 
-**All in One Accessibility for website, PDF and other documents**
-
-Accessibility goes beyond web pages. Along with the website widget, the add-ons below cover PDFs and other documents, so your entire digital content can meet WCAG and other accessibility standards.
-
-**WP accessibility widget paid add-ons**
-
-* <strong>[WordPress Manual Accessibility Audit](https://www.skynettechnologies.com/website-accessibility-audit)</strong>
- * Enhance inclusivity and user experience by evaluating your website’s accessibility by accessibility experts.
- * WCAG 2.0 / WCAG 2.1 / WCAG 2.2 Level AA conformance testing
- * Automated, semi-automated testing
- * Manual testing
- * Simple before-after UI/UX recommendations on how to fix the issues
- * Comprehensive audit report
-
-* <strong>[WordPress Manual Accessibility Remediation](https://www.skynettechnologies.com/full-website-accessibility-remediation)</strong>
- * Enhance website accessibility and inclusivity with our Manual Accessibility Remediation add-on. This service includes fixing accessibility issues and thorough remediation of your website manually. Our experts ensure accessibility with WCAG standards, improve user experience for those with disabilities, and provide a detailed report on the improvements made.
-
-* <strong>[WordPress PDF / Document Accessibility Remediation](https://www.skynettechnologies.com/pdf-accessibility-remediation)</strong>
- * The PDF / Document Remediation provides a list of inaccessible PDFs and remediated PDFs from where you can request PDF remediation service.
-
-* <strong>[WordPress website VPAT /ACR report service](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)</strong>
- * The Voluntary Product Accessibility Template (VPAT), also known as an ACR (Accessibility Conformance Report) starts with an audit and provides current details for an accessible website, application, or any other digital assets.
-
-* <strong>[WordPress White Label Accessibility](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)</strong>
- * Remove the Skynet Technologies logo as well as all of the footer links, popups, report a problem link and more for full white label control.
-* <strong>[WP site live translations](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)</strong>
- * Translate your site into over 190 languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
-* <strong>[Modify Accessibility Menu for WordPress website](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)</strong>
- * Build and fine-tune your widget with the Modify Menu option. Reorder, remove and restructure the widget buttons to fit your users’ specific accessibility needs.
-
-**Accessibility Partnership Opportunities**
-
-* <strong>[WordPress Accessibility Agencies Partnership](https://www.skynettechnologies.com/agency-partners)</strong>
-    Partner with us as an agency to provide comprehensive accessibility solutions to your clients. Get access to exclusive resources, training, and support to help you implement and manage accessibility features effectively.
-
-* <strong>[WordPress Accessibility Affiliated Partnership](https://www.skynettechnologies.com/affiliate-partner)</strong>
-  Join our affiliate program and earn commissions by promoting SkynetAccessibility Widget. Share our Widget with your network and help businesses improve their website accessibility while generating revenue.
-
-For more details, please visit [Accessibility Partnership Opportunities](https://www.skynettechnologies.com/partner-program) Page
-
+Visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
 
 **Send Us an Email**
-You can send an email to our support team: [hello@skynetindia.info](mailto:hello@skynetindia.info)
+
+Email our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
+
+= Accessibility Paid Add-on Services =
+
+[**Manual Accessibility Audit**](https://www.skynettechnologies.com/website-accessibility-audit)
+
+* Evaluate your website's accessibility with a [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
+* WCAG 2.0 / 2.1 / 2.2 Level AA conformance testing
+* Automated, semi-automated, and manual testing
+* Simple before-after UI/UX recommendations on how to fix the issues
+* Comprehensive audit report
+
+[**Manual Accessibility Remediation**](https://www.skynettechnologies.com/full-website-accessibility-remediation)
+
+Our experts manually fix accessibility issues across your website to meet WCAG standards, improve the experience for people with disabilities, and provide a detailed report of the improvements made.
+
+[**VPAT Report / Accessibility Conformance Report (ACR)**](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)
+
+The Voluntary Product Accessibility Template (VPAT), also known as an Accessibility Conformance Report (ACR), starts with an audit and documents the current accessibility of a website, application, or other digital asset.
+
+= Accessibility Paid Add-ons =
+
+A faster, cost-effective way to extend accessibility across your website and documents.
+
+[**SkynetAccessibility Scanner**](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
+
+Automatically scan and monitor your website for WCAG and ADA issues, and track compliance progress quickly.
+
+[**SkynetA11y PDF Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
+
+AI-powered PDF accessibility remediation – upload PDFs, scan website PDFs, and download remediated files.
+
+[**MS Office File Accessibility Checker**](https://www.skynettechnologies.com/file-accessibility-checker)
+
+Make Microsoft Office files (Word, Excel, PowerPoint) accessible quickly and cost-effectively.
+
+[**Voice Search**](https://www.skynettechnologies.com/voice-enabled-search)
+
+Let visitors search your website using their voice.
+
+[**White Label Accessibility**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Remove the Skynet Technologies logo and all footer links, popups, the "report a problem" link, and more for full white-label control.
+
+[**Instant Live Site Translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Translate your website into 160+ languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
+
+[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Reorder, remove, and restructure menu buttons to fit users' specific accessibility needs.
+
+= Partnership Opportunities =
+
+[**Agency Accessibility Partnership**](https://www.skynettechnologies.com/agency-partners)
+
+Partner with us as an agency to provide comprehensive ADA, EAA, and WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+
+[**Affiliate Partnership**](https://www.skynettechnologies.com/affiliate-partner)
+
+Earn commissions by promoting our accessibility solutions and help businesses improve their website accessibility.
+
+For more details, explore [**accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program).
+
+= Supported Languages (190+) =
+
+English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری
+
+== Installation ==
+
+= Prerequisites =
+
+* WordPress 4.9 or higher
+* PHP 7.0 or higher
+* Administrator access to your WordPress dashboard
+* Tested and verified on WordPress 7.0
+
+= Configuration =
+
+Configure the widget from the WordPress admin panel.
+
+**Path:** WordPress Admin → SkynetAccessibility Widget
+
+1. Log in to the WordPress admin panel.
+2. Navigate to **SkynetAccessibility Widget** in the admin menu.
+3. Configure options (color, icon type, position, size).
+4. Save your changes.
+
+== Frequently Asked Questions ==
+
+= Does this free accessibility plugin support multilingual WordPress sites? =
+
+Yes. It supports 190+ languages.
+
+= Which languages do the screen reader, virtual keyboard, and other advanced features support? =
+
+The widget interface supports 190+ languages. In the paid app, Screen Reader supports 100+, Voice Navigation 50+, Talk & Type 50+, Virtual Keyboard 40+, Dictionary Search 20+, and Live Site Translation 160+. [See language support details](https://www.skynettechnologies.com/all-in-one-accessibility/languages).
+
+= How can I upgrade from the free widget to the paid app? =
+
+Upgrade to a paid subscription with 100+ advanced features. Check out the [upgrade steps](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version).
+
+= What additional features are available in the paid version? =
+
+The paid app includes a screen reader, voice navigation, talk & type, virtual keyboard, dictionary search, 12 accessibility profiles tailored for different disability groups, Libras (Brazilian Sign Language), American Sign Language, automated compliance accessibility reports, AI-based remediation guidelines, and more. Explore the [paid accessibility app](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
+
+= Can I try the paid app before buying? =
+
+Yes. The paid app comes with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription) that includes all features.
+
+= Which themes are supported? =
+
+Astra, Divi, Avada, Kadence, GeneratePress, classic and block themes, and page builders such as Elementor, Gutenberg, Beaver Builder, WPBakery, Oxygen and Bricks, and many more.
+
+= Is this plugin compatible with WordPress multisite? =
+
+Yes. Individual sites in a multisite network can configure their own settings.
+
+= Does this plugin work with WooCommerce? =
+
+Yes.
 
 == Third Party Libraries ==
 
-This plugin bundles jscolor (https://jscolor.com)  
+This plugin bundles jscolor (https://jscolor.com)
 License: GPLv3
 
 == External Services ==
 
 This plugin connects to external services operated by Skynet Technologies to provide automated accessibility scanning, widget rendering, and accessibility feature processing. These services perform real-time processing on external servers that cannot be reasonably performed locally within WordPress.
 
-1. Service: ADA Widget Platform API  
-   Domain: https://ada.skynettechnologies.us  
-   Purpose: Performs server-side processing required to generate and manage the accessibility widget, register the site domain, and apply widget configuration changes.  
-   Data Sent: Site URL and plugin configuration options when the plugin is activated or when settings are updated.  
-   Terms of Service: https://www.skynettechnologies.com/terms-conditions  
-   Privacy Policy: https://www.skynettechnologies.com/privacy-policy  
+1. Service: ADA Widget Platform API
+   Domain: https://ada.skynettechnologies.us
+   Purpose: Performs server-side processing required to generate and manage the accessibility widget, register the site domain, and apply widget configuration changes.
+   Data Sent: Site URL and plugin configuration options when the plugin is activated or when settings are updated.
+   Terms of Service: https://www.skynettechnologies.com/terms-conditions
+   Privacy Policy: https://www.skynettechnologies.com/privacy-policy
 
-2. Service: ADA Add-User-Domain API  
-   Domain: https://ada.skynettechnologies.us/api/add-user-domain  
-   Purpose: Registers the site domain with the accessibility platform so that automated accessibility processing and widget services can be provided.  
-   Data Sent: Site domain name.  
-   Terms of Service: https://www.skynettechnologies.com/terms-conditions  
-   Privacy Policy: https://www.skynettechnologies.com/privacy-policy  
+2. Service: ADA Add-User-Domain API
+   Domain: https://ada.skynettechnologies.us/api/add-user-domain
+   Purpose: Registers the site domain with the accessibility platform so that automated accessibility processing and widget services can be provided.
+   Data Sent: Site domain name.
+   Terms of Service: https://www.skynettechnologies.com/terms-conditions
+   Privacy Policy: https://www.skynettechnologies.com/privacy-policy
 
-3. Service: ADA Widget Script Hosting  
-   Domain: https://www.skynettechnologies.com  
-   Purpose: Delivers JavaScript and SVG assets required to render the accessibility widget on the front end.  
-   Data Sent: None. (Static assets only)  
-   Terms of Service: https://www.skynettechnologies.com/terms-conditions  
-   Privacy Policy: https://www.skynettechnologies.com/privacy-policy  
+3. Service: ADA Widget Script Hosting
+   Domain: https://www.skynettechnologies.com
+   Purpose: Delivers JavaScript and SVG assets required to render the accessibility widget on the front end.
+   Data Sent: None. (Static assets only)
+   Terms of Service: https://www.skynettechnologies.com/terms-conditions
+   Privacy Policy: https://www.skynettechnologies.com/privacy-policy
 
-4. Service: Widget Setting Update Platform API  
-   Domain: https://ada.skynettechnologies.us/api/widget-setting-update-platform  
-   Purpose: Processes and applies widget configuration changes on the accessibility platform servers.  
-   Data Sent: Plugin configuration settings when saved by the site administrator.  
-   Terms of Service: https://www.skynettechnologies.com/terms-conditions  
-   Privacy Policy: https://www.skynettechnologies.com/privacy-policy  
+4. Service: Widget Setting Update Platform API
+   Domain: https://ada.skynettechnologies.us/api/widget-setting-update-platform
+   Purpose: Processes and applies widget configuration changes on the accessibility platform servers.
+   Data Sent: Plugin configuration settings when saved by the site administrator.
+   Terms of Service: https://www.skynettechnologies.com/terms-conditions
+   Privacy Policy: https://www.skynettechnologies.com/privacy-policy
 
+5. Service: ipapi – IP Geolocation API
+   Domain: https://ipapi.co (endpoint: /json/)
+   Purpose: Called once during installation to detect whether the site is in the EU, so the EU-based widget script can be added.
+   Data Sent: The server's IP address (sent automatically with the request).
+   Terms of Service: https://ipapi.co/terms/
+   Privacy Policy: https://ipapi.co/privacy/
 
-==Screenshots==
-1. Supports 190 languages and 90 plus features
-2. 9 Personalize Accessibility Profile
-3. Voice Navigation
-4. Flexible Widget Options
-5. Supports 51 plus accessibility standards
-6. Security and Compliance
-7. Automated Scanning Report and Accessibility Score
+== Screenshots ==
 
-**WordPress Accessibility Widget Demo Video**
-[youtube https://www.youtube.com/watch?v=X70XtvGyvSs]
-
-== Frequently Asked Questions ==
-= Is this accessibility plugin compatible with WordPress multisite? =
-Yes
-
-= Does it support multilingual WordPress sites? =
-Yes. The widget supports 190+ languages, and works seamlessly with WordPress multilingual setups, including WPML, Polylang, and core language packs. The interface automatically adapts to the preferred language of the user when available.
-
-= Is it compatible with all WordPress themes and page builders? =
-Yes. It works with most WordPress themes, and builders, including Elementor, Divi, Gutenberg, Beaver Builder, Avada, Astra, GeneratePass, and other custom themes.
-
-= Does this plugin work with WooCommerce? =
-Absolutely
-
-= Supported Languages (190+ Languages) =
-English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری
-
-
+1. Supports 190+ languages with automatic language detection
+2. Skip to Navigation, Content and Footer
+3. Content adjustment options
+4. Visual and color adjustments
+5. Reading mask
+6. Widget customization: colors, size, icon and position
+7. Accessibility statement
 
 == Changelog ==
+= 1.4 =
+* Minor improvement
+
+
 = 1.3 =
 * New widget settings UI: Appearance Design, Paid Features and Accessibility Score
 

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SkynetAccessibility Widget
  * Description: Configure and display the Skynet Technologies accessibility widget on your WordPress site.
- * Version: 1.3
+ * Version: 1.4
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * License: GPL-2.0-or-later
@@ -15,7 +15,7 @@ namespace SkynetAccessibilityWidget;
 defined('ABSPATH') || exit;
 
 const SLUG = 'skynetaccessibility-widget';
-const VERSION = '1.3';
+const VERSION = '1.4';
 const CAPABILITY = 'manage_options';
 const ENABLED_OPTION = 'skynetaccessibility_widget_enabled';
 const READY_DOMAIN_OPTION = 'skynetaccessibility_widget_ready_domain';
